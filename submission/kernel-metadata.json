@@ -1,0 +1,17 @@
+{
+  "id": "anuragdhiman09/gga-scripted-baseline",
+  "title": "GGA scripted baseline",
+  "code_file": "gga-scripted-baseline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "generalist-gaming-agent"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}
